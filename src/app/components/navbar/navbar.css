@@ -1,6 +1,24 @@
-nav{
-background:#1d3557;
-color:white;
-padding:15px;
-font-size:20px;
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#1f3556;
+    color:white;
+    padding:20px 40px;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display :flex;
+    list-style:none;
+    gap:30px;
+}
+.nav-links a{
+    color: white;
+    text-decoration:none;
+    font-size:18px;
 }

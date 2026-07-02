@@ -1,16 +1,15 @@
 import { Component } from '@angular/core';
-
+import {RouterOutlet} from '@angular/router';
 import { Navbar } from './components/navbar/navbar';
-import { BookListComponent } from './components/book-list/book-list';
-import { Cart } from './components/cart/cart';
+
 
 @Component({
 selector: 'app-root',
+standalone : true,
 
 imports: [
 Navbar,
-BookListComponent,
-Cart
+RouterOutlet,
 ],
 
 templateUrl: './app.html',
@@ -18,5 +17,4 @@ templateUrl: './app.html',
 styleUrl: './app.css'
 })
 
-export class App {
-}
+export class App {}
